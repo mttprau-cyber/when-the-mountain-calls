@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls: The ASCII Roguelike</title>
+<style>
+  html,body{margin:0;padding:0;width:100%;height:100%;background:#070b12;overflow:hidden}
+  #game{display:block;width:100vw;height:100vh;background:#070b12}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<canvas id="game" role="img" aria-label="When the Mountain Calls ASCII roguelike game canvas"></canvas>
+<div id="status" class="sr-only" role="status" aria-live="polite">When the Mountain Calls loading</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
